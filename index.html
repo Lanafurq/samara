@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz 2 Anos</title>
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background-color: #1a1a1a; 
+            color: white; 
+            font-family: sans-serif; 
+            text-align: center; 
+        }
+        
+        /* Tela inicial */
+        #capa { 
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+        }
+        
+        button { 
+            padding: 15px 30px; 
+            background: #d63384; 
+            color: white; 
+            border: none; 
+            border-radius: 25px; 
+            font-size: 1.2rem; 
+            cursor: pointer; 
+            margin-top: 20px;
+        }
+
+        /* Galeria */
+        #galeria { 
+            display: none; 
+            padding: 20px; 
+        }
+        
+        img { 
+            width: 100%; 
+            max-width: 500px; 
+            display: block; 
+            margin: 0 auto 20px auto; 
+            border-radius: 15px; 
+        }
+    </style>
+</head>
+<body>
+
+    <div id="capa">
+        <h1>Feliz 2 Anos!</h1>
+        <button onclick="mostrar()">Ver nossa jornada</button>
+    </div>
+
+    <div id="galeria">
+        <!-- Cole o nome dos seus arquivos aqui embaixo -->
+        <img src="1.jpeg">
+        
+        <img src="2.jpeg">
+
+        <img src="3.jpeg">
+
+        <img src="4.jpeg">
+
+        <img src="5.jpeg">
+
+        <img src="6.jpeg">
+
+        <img src="7.jpeg">
+
+        <img src="8.jpeg">
+
+        <img src="9.jpeg">
+
+        <img src="ultima.jpeg">
+        
+    </div>
+
+    <script>
+        function mostrar() {
+            document.getElementById('capa').style.display = 'none';
+            document.getElementById('galeria').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
